@@ -84,7 +84,7 @@ window.SITE_DATA = {
     "description": "Explore autonomous mobility for logistics, healthcare, hospitality, and industrial environments.",
     "items": [
       {
-        "label": "ROM / AMR PLATFORM",
+        "label": "ROM / BASE AMR PLATFORM",
         "category": "AUTONOMOUS MOBILE ROBOT",
         "name": "Intelligent movement. Real possibilities.",
         "description": "Autonomous mobile robotics for transport and delivery in shared indoor spaces. Talk to our team about your environment, workflow, and integration needs.",
@@ -103,6 +103,31 @@ window.SITE_DATA = {
           {
             "label": "Engineering",
             "value": "Hardware & software"
+          }
+        ],
+        "cta": "Discuss your application",
+        "ctaHref": "#contact"
+      },
+      {
+        "label": "ROM / 300 KG LIFT AMR",
+        "category": "LIFTING AUTONOMOUS MOBILE ROBOT",
+        "name": "KILO MOVERS",
+        "description": "A lifting autonomous mobile robot with a 300 kg payload capacity. KILO MOVERS combines autonomous transport with a lifting mechanism for material handling in warehouses and industrial environments.",
+        "image": "assets/300-kg-payload-amr.webp",
+        "imageAlt": "Reference image of the YOUIBOT L300 lifting AMR, illustrating the 300 kg lifting robot category",
+        "imageCaption": "REFERENCE IMAGE / YOUIBOT L300",
+        "details": [
+          {
+            "label": "Payload capacity",
+            "value": "300 kg"
+          },
+          {
+            "label": "Mechanism",
+            "value": "Integrated lift"
+          },
+          {
+            "label": "Applications",
+            "value": "Material handling & transport"
           }
         ],
         "cta": "Discuss your application",
@@ -269,7 +294,7 @@ window.SITE_DATA = {
     "headingLine2": "next",
     "headingAccent": "move?",
     "description": "Have a space, a challenge, or an idea? Talk to us about robotics, automation, and your next project.",
-    "email": "contact@romdynamics.com",
+    "email": "romrobotics@gmail.com",
     "phone": "+95 9 2500 7400 5",
     "location": "SOUTH OAKKALAPA, YANGON, MYANMAR"
   },

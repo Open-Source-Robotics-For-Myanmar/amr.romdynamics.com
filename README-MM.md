@@ -168,6 +168,8 @@ GitHub integration ချိတ်ပြီးနောက် commit/push လု
 
 ## အမှန်တကယ်တင်မယ့် content
 
+`assets/300-kg-payload-amr.webp` က [REPROBOTS မှ YOUIBOT L300](https://www.reprobots.com/product-page/youibot-l300-lifting-series-amr) ရဲ့ reference ပုံဖြစ်ပါတယ်။ KILO MOVERS အစစ်ရဲ့ပုံ မဟုတ်တာကို website ရဲ့ caption မှာ ဖော်ပြထားပါတယ်။ ကိုယ့် product ပုံအစစ်ရရင် ဖိုင်ကို အစားထိုးပြီး သက်ဆိုင်ရာ product ရဲ့ `imageAlt` နဲ့ `imageCaption` ကိုပါ ပြင်ပါ။
+
 Company website/contact နဲ့ AMR စာသားတွေကို ROM Dynamics အတွက် ဖြည့်ထားပါတယ်။ လက်ရှိ AMR SVG က concept illustration ဖြစ်ပြီး product photograph အစစ်နဲ့ အစားထိုးနိုင်ပါတယ်။ Engineer/advisor ပုံနဲ့ profile တွေက သင်ဖြည့်ရန်ထားရှိထားတဲ့ နေရာတွေပါ။
 
 Member အမည်၊ ပုံ၊ ရာထူး၊ advisor affiliation နဲ့ product အမည်/specs အစစ်တွေ ဖြည့်ပြီး နောက်ဆုံး preview ကြည့်ပါ။ Team ဖြည့်ပြီးရင် `team.sampleNote` ကို `""` လုပ်ပါ။ Browser title နဲ့ description ကို `meta` မှာ ပြင်နိုင်ပြီး social preview အတွက် `public/index.html` ရဲ့ မူလ title/meta tags ကိုပါ တူအောင်ထားပါ။

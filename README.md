@@ -92,6 +92,8 @@ Includes a responsive menu with Escape-to-close, skip link, visible keyboard foc
 
 ## Asset credits
 
+- `public/assets/300-kg-payload-amr.webp`: YOUIBOT L300 reference product image from [REPROBOTS](https://www.reprobots.com/product-page/youibot-l300-lifting-series-amr). This illustrates the lifting AMR category and is identified on the page as a reference image; it is not a photograph of ROM Dynamics' KILO MOVERS. Replace it with your own product photo when available, and then update `imageAlt` and `imageCaption` in the corresponding product item.
+
 - `amr-concept.svg` and `mark.svg`: original sample illustrations for this template.
 - DM Sans: Colophon Foundry; IBM Plex Mono: IBM. Both fonts are distributed under the SIL Open Font License; license files are in `public/assets/`.
 
