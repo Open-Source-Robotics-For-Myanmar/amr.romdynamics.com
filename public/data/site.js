@@ -17,6 +17,7 @@ window.SITE_DATA = {
     { "label": "Vision", "href": "#vision" },
     { "label": "Products", "href": "#products" },
     { "label": "Technology", "href": "#technology" },
+    { "label": "Team", "href": "#team" },
     { "label": "About", "href": "#about" },
     { "label": "Contact", "href": "#contact" }
   ],
@@ -92,6 +93,33 @@ window.SITE_DATA = {
       { "title": "Create", "description": "Bring your design and engineering approach to life in a few clear words." },
       { "title": "Improve", "description": "Show how your product helps customers take their next step." }
     ]
+  },
+  "team": {
+    "label": "THE PEOPLE",
+    "heading": "The people",
+    "headingMuted": "behind the possibilities.",
+    "introHeading": "From an idea to something real.",
+    "description": "Meet the people who turn ideas into working products. Introduce your engineers, designers, and builders here.",
+    "sampleNote": "Sample profiles and stock portraits. Replace these with your own team.",
+    "members": [
+      { "name": "Sample Engineer 01", "role": "Mechanical Engineer", "focus": "Product design & prototyping", "image": "assets/people/engineer-01.jpg", "imageAlt": "Sample stock portrait for an engineering profile", "profileUrl": "" },
+      { "name": "Sample Engineer 02", "role": "Electrical Engineer", "focus": "Electronics & embedded systems", "image": "assets/people/engineer-02.jpg", "imageAlt": "Sample stock portrait for an engineering profile", "profileUrl": "" },
+      { "name": "Sample Engineer 03", "role": "Software Engineer", "focus": "Software & intelligent systems", "image": "assets/people/engineer-03.jpg", "imageAlt": "Sample stock portrait for an engineering profile", "profileUrl": "" },
+      { "name": "Sample Engineer 04", "role": "Systems Engineer", "focus": "Integration & testing", "image": "assets/people/engineer-04.jpg", "imageAlt": "Sample stock portrait for an engineering profile", "profileUrl": "" },
+      { "name": "Sample Engineer 05", "role": "Product Designer", "focus": "Research & user experience", "image": "assets/people/engineer-05.jpg", "imageAlt": "Sample stock portrait for a design profile", "profileUrl": "" },
+      { "name": "Sample Engineer 06", "role": "Controls Engineer", "focus": "Motion planning & control", "image": "assets/people/engineer-06.jpg", "imageAlt": "Sample stock portrait for an engineering profile", "profileUrl": "" }
+    ],
+    "advisors": {
+      "label": "TEACHERS & ADVISORS",
+      "heading": "Guided by",
+      "headingMuted": "experience.",
+      "description": "Introduce the teachers, mentors, and technical advisors who guide your team. Share their expertise and affiliations here.",
+      "members": [
+        { "title": "SAMPLE PROFESSOR", "name": "Sample Advisor 01", "role": "Engineering Advisor", "affiliation": "Your institution or company", "focus": "Product engineering & research", "image": "assets/people/advisor-01.jpg", "imageAlt": "Sample stock portrait for an advisor profile", "profileUrl": "" },
+        { "title": "SAMPLE TEACHER", "name": "Sample Advisor 02", "role": "Technical Mentor", "affiliation": "Your institution or company", "focus": "Systems design & education", "image": "assets/people/advisor-02.jpg", "imageAlt": "Sample stock portrait for a teacher profile", "profileUrl": "" },
+        { "title": "SAMPLE RESEARCHER", "name": "Sample Advisor 03", "role": "Research Advisor", "affiliation": "Your institution or company", "focus": "Applied research & innovation", "image": "assets/people/advisor-03.jpg", "imageAlt": "Sample stock portrait for a research advisor profile", "profileUrl": "" }
+      ]
+    }
   },
   "about": {
     "label": "OUR STORY",

@@ -32,6 +32,8 @@ The browser title and description update from the data file. Social preview bots
 | `products.items` | Product collection: images, names, descriptions, detail rows, links |
 | `products.applications` | Application/industry cards |
 | `technology` | Approach copy, illustration, and step list |
+| `team` | Engineer portraits, names, roles, focus areas, optional profile links |
+| `team.advisors` | Teacher/advisor portraits, titles, roles, affiliations |
 | `about` | Company introduction, website link, values |
 | `contact` | Contact headline, email, optional phone, location |
 | `footer` | Copyright name, footer tagline, and `socials` links |
@@ -48,9 +50,17 @@ For a non-robotics product, replace both `hero.image` and `products.items[].imag
 
 The accent color updates the interface; the sample SVG illustrations have their own red fills. Replace those illustrations and `brand.logo` for a fully different brand. The favicon follows `brand.logo` after content loads. Longer wordmarks automatically shrink to fit.
 
+### Engineers, teachers, and advisors
+
+Edit `team.members` for engineers and `team.advisors.members` for teachers and mentors. Profiles support `name`, `role`, `focus`, `image`, `imageAlt`, and optional `profileUrl`. Advisors also support `title` and `affiliation`. Add or remove objects to change the number of people. Leave `profileUrl` empty when no link is available.
+
+Place replacement photos in `public/assets/people/` and update their paths. The shipped names and roles are fictional sample profiles; the stock photos do not identify ROM Dynamics employees or advisors. After replacing the samples, set `team.sampleNote` to an empty string. Portraits work offline and appear in black and white, revealing color on hover or keyboard focus. Desktop uses three columns, tablets two, and small phones one.
+
+Set `team` to `null` and remove the Team navigation item to omit the whole section. An empty advisor members list omits the advisor subsection. Direct section links are `#team` and `#advisors`.
+
 ### Links and contacts
 
-Replace `example.com` links and `hello@example.com` before publishing a real business website. The contact CTA opens the visitor’s email application; no form messages are collected. Leave `contact.phone` or `contact.email` empty to hide them. Navigation anchors use the fixed section IDs: `#home`, `#vision`, `#products`, `#technology`, `#about`, `#contact`.
+Replace `example.com` links and `hello@example.com` before publishing a real business website. The contact CTA opens the visitor’s email application; no form messages are collected. Leave `contact.phone` or `contact.email` empty to hide them. Navigation anchors use the fixed section IDs: `#home`, `#vision`, `#products`, `#technology`, `#team`, `#advisors`, `#about`, `#contact`.
 
 Edit `footer.socials` to change social profile links. Each item has a `label` and `href`; add or remove items as needed. The included LinkedIn, GitHub, and Facebook URLs are ROM Dynamics profiles supplied for this site. Links open in a new tab. Set `socials` to `[]` to hide the social navigation.
 
@@ -82,3 +92,17 @@ Includes a responsive menu with Escape-to-close, skip link, visible keyboard foc
 
 - `amr-concept.svg` and `mark.svg`: original sample illustrations for this template.
 - DM Sans: Colophon Foundry; IBM Plex Mono: IBM. Both fonts are distributed under the SIL Open Font License; license files are in `public/assets/`.
+
+### Sample portrait sources
+
+Stock portraits are downloaded from Unsplash and stored locally for offline previews. These images are layout samples, not staff identity data. Original image URLs:
+
+- Engineer 01: https://images.unsplash.com/photo-1500648767791-00dcc994a43e
+- Engineer 02: https://images.unsplash.com/photo-1494790108377-be9c29b29330
+- Engineer 03: https://images.unsplash.com/photo-1506794778202-cad84cf45f1d
+- Engineer 04: https://images.unsplash.com/photo-1534528741775-53994a69daeb
+- Engineer 05: https://images.unsplash.com/photo-1531123897727-8f129e1688ce
+- Engineer 06: https://images.unsplash.com/photo-1531384441138-2736e62e0919
+- Advisor 01: https://images.unsplash.com/photo-1560250097-0b93528c311a
+- Advisor 02: https://images.unsplash.com/photo-1580489944761-15a19d654956
+- Advisor 03: https://images.unsplash.com/photo-1519085360753-af0119f7cbe7
