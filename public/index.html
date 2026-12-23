@@ -1,24 +1,226 @@
+
 <!doctype html>
 <html lang="en">
+
 <head>
+
+  <!-- Document Metadata -->
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111111">
-  <meta name="description" content="Autonomous mobile robots and intelligent systems by ROM Dynamics. Robotics engineering for logistics, healthcare, hospitality, and industry in Myanmar.">
-  <meta property="og:title" content="ROM Dynamics — Autonomous Mobile Robots">
-  <meta property="og:description" content="Autonomous mobile robots and intelligent systems by ROM Dynamics. Robotics engineering for logistics, healthcare, hospitality, and industry in Myanmar.">
+
+  <meta
+    name="description"
+    content="Autonomous mobile robots and intelligent systems by ROM Dynamics. Robotics engineering for logistics, healthcare, hospitality, and industry in Myanmar."
+  >
+
+  <!-- Open Graph Metadata -->
+
+  <meta
+    property="og:title"
+    content="ROM Dynamics — Autonomous Mobile Robots"
+  >
+
+  <meta
+    property="og:description"
+    content="Autonomous mobile robots and intelligent systems by ROM Dynamics. Robotics engineering for logistics, healthcare, hospitality, and industry in Myanmar."
+  >
+
   <meta property="og:type" content="website">
+
   <title>ROM Dynamics — Autonomous Mobile Robots</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  <!-- Favicon -->
+
+  <link
+    rel="icon"
+    href="assets/mark.svg"
+    type="image/svg+xml"
+  >
+
+
+  <!-- Fonts and Stylesheets -->
+
+  <link
+    rel="preload"
+    href="assets/dm-sans.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  >
+
   <link rel="stylesheet" href="styles.css">
+
+
+  <!-- JavaScript -->
+
   <script src="data/site.js" defer></script>
   <script src="script.js" defer></script>
+
 </head>
+
+
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div id="site" aria-busy="true"><p class="load-error" role="status">Loading…</p></div>
-  <template id="map-template"><div class="map-visual" aria-hidden="true"><svg viewBox="0 0 600 400"><defs><pattern id="map-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="currentColor" stroke-opacity=".12"/></pattern></defs><rect width="600" height="400" fill="url(#map-grid)"/><g class="map-walls" fill="none" stroke="currentColor" stroke-width="2"><path d="M75 325V75h200v100h100V75h150v250H375v-75H225v75Z"/><path d="M125 125h100v75H125zm300 0h50v125h-50z"/></g><path class="map-path" d="M150 275H275V225H325V125H350"/><circle class="map-destination" cx="350" cy="125" r="7"/><g transform="translate(150 275)"><circle class="scan-ring" r="65"/><circle class="scan-ring second" r="42"/><rect x="-18" y="-13" width="36" height="26" rx="7" fill="#111"/><path d="m-5-5 7 5-7 5" fill="none" stroke="#fff" stroke-width="2"/></g></svg><span class="mono">SENSE → PLAN → MOVE</span></div></template>
-  <noscript><p>This product showcase requires JavaScript to load its content. Please enable JavaScript and refresh.</p></noscript>
+
+  <!-- Accessibility -->
+
+  <a class="skip-link" href="#main">
+    Skip to content
+  </a>
+
+
+  <!-- Main Application Container -->
+
+  <div id="site" aria-busy="true">
+
+    <p class="load-error" role="status">
+      Loading…
+    </p>
+
+  </div>
+
+
+  <!-- Technology Map Template -->
+
+  <template id="map-template">
+
+    <div class="map-visual" aria-hidden="true">
+
+      <svg viewBox="0 0 600 400">
+
+        <defs>
+
+          <pattern
+            id="map-grid"
+            width="25"
+            height="25"
+            patternUnits="userSpaceOnUse"
+          >
+
+            <path
+              d="M25 0H0V25"
+              fill="none"
+              stroke="currentColor"
+              stroke-opacity=".12"
+            />
+
+          </pattern>
+
+        </defs>
+
+
+        <!-- Map Background -->
+
+        <rect
+          width="600"
+          height="400"
+          fill="url(#map-grid)"
+        />
+
+
+        <!-- Map Walls -->
+
+        <g
+          class="map-walls"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+
+          <path
+            d="M75 325V75h200v100h100V75h150v250H375v-75H225v75Z"
+          />
+
+          <path
+            d="M125 125h100v75H125zm300 0h50v125h-50z"
+          />
+
+        </g>
+
+
+        <!-- Navigation Path -->
+
+        <path
+          class="map-path"
+          d="M150 275H275V225H325V125H350"
+        />
+
+
+        <!-- Destination -->
+
+        <circle
+          class="map-destination"
+          cx="350"
+          cy="125"
+          r="7"
+        />
+
+
+        <!-- Robot Position and Scanning Animation -->
+
+        <g transform="translate(150 275)">
+
+          <circle
+            class="scan-ring"
+            r="65"
+          />
+
+          <circle
+            class="scan-ring second"
+            r="42"
+          />
+
+
+          <!-- Robot Body -->
+
+          <rect
+            x="-18"
+            y="-13"
+            width="36"
+            height="26"
+            rx="7"
+            fill="#111"
+          />
+
+
+          <!-- Robot Direction Indicator -->
+
+          <path
+            d="m-5-5 7 5-7 5"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+          />
+
+        </g>
+
+      </svg>
+
+
+      <!-- Map Caption -->
+
+      <span class="mono">
+        SENSE → PLAN → MOVE
+      </span>
+
+    </div>
+
+  </template>
+
+
+  <!-- JavaScript Disabled Fallback -->
+
+  <noscript>
+
+    <p>
+      This product showcase requires JavaScript to load its content.
+      Please enable JavaScript and refresh.
+    </p>
+
+  </noscript>
+
 </body>
+
 </html>

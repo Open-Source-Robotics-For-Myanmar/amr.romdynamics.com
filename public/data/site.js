@@ -46,7 +46,7 @@ window.SITE_DATA = {
     "wordmark": "ROM",
     "submark": "DYNAMICS",
     "tagline": "Movement. Made intelligent.",
-    "subtitle": "Autonomous Mobile Robots.",
+    "subtitle": "Autonomous Mobile Robots",
     "image": "assets/amr-concept.svg",
     "cta": "Explore our robots",
     "ctaHref": "#products",
@@ -54,9 +54,9 @@ window.SITE_DATA = {
     "footerLine2": "ENGINEERED WITH PURPOSE."
   },
   "vision": {
-    "label": "THE VISION",
+    "label": "OUR VISION",
     "heading": "Let robots move.",
-    "headingMuted": "Let people do more.",
+    "headingMuted": "Let people create more.",
     "paragraphs": [
       "Movement is at the heart of every operation. ROM Dynamics develops autonomous mobile robots and intelligent systems for the everyday journeys that keep businesses moving.",
       "From a warehouse floor to a hospital corridor, we bring hardware, software, and engineering together to put robotics to work."
@@ -72,83 +72,175 @@ window.SITE_DATA = {
       },
       {
         "title": "Build for your operation.",
-        "description": "Connect robotics engineering with the needs of your people, spaces, and workflows."
+        "description": "Connect robotics engineering to meet your business requirements, spaces, and workflows."
       }
     ]
   },
+
   "products": {
     "label": "OUR ROBOTS",
     "eyebrow": "AUTONOMY. WITH PURPOSE.",
     "heading": "Meet your next",
     "headingMuted": "move.",
-    "description": "Explore autonomous mobility for logistics, healthcare, hospitality, and industrial environments.",
+    "description": "Discover intelligent robotic solutions designed for industrial automation, healthcare, hospitality, education, and precision-driven operations.",
+
     "items": [
       {
-        "label": "ROM / BASE AMR PLATFORM",
-        "category": "AUTONOMOUS MOBILE ROBOT",
-        "name": "Intelligent movement. Real possibilities.",
-        "description": "Autonomous mobile robotics for transport and delivery in shared indoor spaces. Talk to our team about your environment, workflow, and integration needs.",
-        "image": "assets/amr-concept.svg",
-        "imageAlt": "Concept illustration of an autonomous mobile robot platform",
-        "imageCaption": "CONCEPT ILLUSTRATION",
+        "label": "INDUSTRIAL / LIFT AMR",
+        "category": "HEAVY-DUTY AUTONOMOUS MOBILE ROBOT",
+        "name": "Moving heavy loads. Automating operations.",
+        "description": "Designed for factories and warehouses, our Industrial Lift AMR automates the lifting and transportation of heavy materials. With payload capabilities ranging from a 300 kg prototype to the 1.5-ton class, it brings autonomous material handling to demanding industrial environments.",
+        "image": "assets/300-kg-payload-amr.webp",
+        "imageAlt": "Reference image of a 300 kg industrial lifting autonomous mobile robot",
+        "imageCaption": "300 KG REFERENCE MODEL",
         "details": [
           {
-            "label": "Product category",
-            "value": "Autonomous Mobile Robots"
+            "label": "Payload capacity",
+            "value": "300 kg – 1.5 ton"
+          },
+          {
+            "label": "Core capability",
+            "value": "Autonomous lifting & transport"
           },
           {
             "label": "Applications",
-            "value": "Transport & delivery"
-          },
-          {
-            "label": "Engineering",
-            "value": "Hardware & software"
+            "value": "Factories & warehouses"
           }
         ],
         "cta": "Discuss your application",
         "ctaHref": "#contact"
       },
+
       {
-        "label": "ROM / 300 KG LIFT AMR",
-        "category": "LIFTING AUTONOMOUS MOBILE ROBOT",
-        "name": "KILO MOVERS",
-        "description": "A lifting autonomous mobile robot with a 300 kg payload capacity. KILO MOVERS combines autonomous transport with a lifting mechanism for material handling in warehouses and industrial environments.",
-        "image": "assets/300-kg-payload-amr.webp",
-        "imageAlt": "Reference image of the YOUIBOT L300 lifting AMR, illustrating the 300 kg lifting robot category",
-        "imageCaption": "REFERENCE IMAGE / YOUIBOT L300",
+        "label": "HOSPITAL / AMR",
+        "category": "HEALTHCARE AUTONOMOUS MOBILE ROBOT",
+        "name": "Smarter delivery. Better workflows.",
+        "description": "An autonomous mobile robot designed to streamline internal transportation in hospitals. It supports the delivery of medications, laboratory samples, and medical supplies across healthcare facilities.",
+        "image": "assets/hospital-amr.webp",
+        "imageAlt": "Hospital autonomous mobile robot designed for medical supply transportation",
+        "imageCaption": "HOSPITAL AUTOMATION",
         "details": [
           {
-            "label": "Payload capacity",
-            "value": "300 kg"
+            "label": "Core capability",
+            "value": "Autonomous indoor delivery"
           },
           {
-            "label": "Mechanism",
-            "value": "Integrated lift"
+            "label": "Transport",
+            "value": "Medication & medical supplies"
           },
           {
             "label": "Applications",
-            "value": "Material handling & transport"
+            "value": "Hospitals & healthcare facilities"
+          }
+        ],
+        "cta": "Discuss your application",
+        "ctaHref": "#contact"
+      },
+
+      {
+        "label": "RESTAURANT / AMR",
+        "category": "AUTONOMOUS SERVICE ROBOT",
+        "name": "Delivering service through autonomy.",
+        "description": "Designed for restaurant environments, our Restaurant AMR autonomously transports food and meals while navigating indoor spaces and avoiding obstacles to support everyday food service operations.",
+        "image": "assets/restaurant-amr.webp",
+        "imageAlt": "Autonomous restaurant delivery robot transporting meals",
+        "imageCaption": "AUTONOMOUS FOOD DELIVERY",
+        "details": [
+          {
+            "label": "Core capability",
+            "value": "Autonomous food delivery"
+          },
+          {
+            "label": "Navigation",
+            "value": "Indoor obstacle avoidance"
+          },
+          {
+            "label": "Applications",
+            "value": "Restaurants & food service"
+          }
+        ],
+        "cta": "Discuss your application",
+        "ctaHref": "#contact"
+      },
+
+      {
+        "label": "GENERAL / EDU AMR",
+        "category": "VERSATILE AUTONOMOUS MOBILE ROBOT PLATFORM",
+        "name": "One platform. Multiple possibilities.",
+        "description": "A versatile autonomous mobile robot platform designed for material transportation, practical experimentation, and robotics research. Suitable for industrial facilities, warehouses, offices, and educational environments.",
+        "image": "assets/general-edu-amr.webp",
+        "imageAlt": "General purpose autonomous mobile robot platform",
+        "imageCaption": "GENERAL-PURPOSE ROBOTICS PLATFORM",
+        "details": [
+          {
+            "label": "Core capability",
+            "value": "Autonomous mobility"
+          },
+          {
+            "label": "Applications",
+            "value": "Transport & experimentation"
+          },
+          {
+            "label": "Environments",
+            "value": "Industry, offices & education"
+          }
+        ],
+        "cta": "Discuss your application",
+        "ctaHref": "#contact"
+      },
+
+      {
+        "label": "ROBOTIC ARM / MULTIFUNCTIONAL",
+        "category": "VISION-GUIDED ROBOTIC ARM",
+        "name": "Precision meets intelligent automation.",
+        "description": "An intelligent robotic arm integrating camera-based object detection to identify object locations and perform automated pick-and-place operations. Designed for manufacturing workflows, including assembly, sorting, packaging, and laboratory applications.",
+        "image": "assets/multifunctional-robot-arm.webp",
+        "imageAlt": "Camera-equipped robotic arm performing vision-guided pick and place automation",
+        "imageCaption": "VISION-GUIDED ROBOTIC AUTOMATION",
+        "details": [
+          {
+            "label": "Core capability",
+            "value": "Automated pick & place"
+          },
+          {
+            "label": "Vision system",
+            "value": "Camera & object detection"
+          },
+          {
+            "label": "Applications",
+            "value": "Assembly, sorting & packaging"
           }
         ],
         "cta": "Discuss your application",
         "ctaHref": "#contact"
       }
     ],
+
     "applications": [
       {
         "label": "01 / INDUSTRY",
-        "title": "Warehouse & logistics",
-        "description": "Explore autonomous movement for material handling and warehouse operations."
+        "title": "Factories & warehouses",
+        "description": "Automate heavy-load transportation and material handling with autonomous mobile robots designed for industrial operations."
       },
       {
         "label": "02 / HEALTHCARE",
-        "title": "Hospitals & care",
-        "description": "Bring robotics into the everyday transport needs of healthcare environments."
+        "title": "Hospitals & medical facilities",
+        "description": "Support internal hospital logistics through autonomous transportation of medications, laboratory samples, and medical supplies."
       },
       {
         "label": "03 / HOSPITALITY",
-        "title": "Hotels & service",
-        "description": "Explore autonomous delivery and service applications for hotels and restaurants."
+        "title": "Restaurants & food service",
+        "description": "Improve food delivery workflows with autonomous robots that navigate indoor environments and avoid obstacles."
+      },
+      {
+        "label": "04 / EDUCATION & RESEARCH",
+        "title": "Learning & experimentation",
+        "description": "Explore autonomous mobility through flexible robotic platforms for educational, experimental, and research applications."
+      },
+      {
+        "label": "05 / MANUFACTURING",
+        "title": "Precision & production",
+        "description": "Bring vision-guided robotic automation into assembly, sorting, packaging, and pick-and-place operations."
       }
     ]
   },
