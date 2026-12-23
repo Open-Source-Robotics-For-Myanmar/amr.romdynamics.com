@@ -116,7 +116,7 @@ window.SITE_DATA = {
         "category": "HEALTHCARE AUTONOMOUS MOBILE ROBOT",
         "name": "Smarter delivery. Better workflows.",
         "description": "An autonomous mobile robot designed to streamline internal transportation in hospitals. It supports the delivery of medications, laboratory samples, and medical supplies across healthcare facilities.",
-        "image": "assets/hospital-amr.webp",
+        "image": "assets/nurse.jpeg",
         "imageAlt": "Hospital autonomous mobile robot designed for medical supply transportation",
         "imageCaption": "HOSPITAL AUTOMATION",
         "details": [
@@ -142,7 +142,7 @@ window.SITE_DATA = {
         "category": "AUTONOMOUS SERVICE ROBOT",
         "name": "Delivering service through autonomy.",
         "description": "Designed for restaurant environments, our Restaurant AMR autonomously transports food and meals while navigating indoor spaces and avoiding obstacles to support everyday food service operations.",
-        "image": "assets/restaurant-amr.webp",
+        "image": "assets/waiter.jpeg",
         "imageAlt": "Autonomous restaurant delivery robot transporting meals",
         "imageCaption": "AUTONOMOUS FOOD DELIVERY",
         "details": [
@@ -168,7 +168,7 @@ window.SITE_DATA = {
         "category": "VERSATILE AUTONOMOUS MOBILE ROBOT PLATFORM",
         "name": "One platform. Multiple possibilities.",
         "description": "A versatile autonomous mobile robot platform designed for material transportation, practical experimentation, and robotics research. Suitable for industrial facilities, warehouses, offices, and educational environments.",
-        "image": "assets/general-edu-amr.webp",
+        "image": "assets/edu.jpeg",
         "imageAlt": "General purpose autonomous mobile robot platform",
         "imageCaption": "GENERAL-PURPOSE ROBOTICS PLATFORM",
         "details": [
@@ -194,7 +194,7 @@ window.SITE_DATA = {
         "category": "VISION-GUIDED ROBOTIC ARM",
         "name": "Precision meets intelligent automation.",
         "description": "An intelligent robotic arm integrating camera-based object detection to identify object locations and perform automated pick-and-place operations. Designed for manufacturing workflows, including assembly, sorting, packaging, and laboratory applications.",
-        "image": "assets/multifunctional-robot-arm.webp",
+        "image": "assets/edu.jpeg",
         "imageAlt": "Camera-equipped robotic arm performing vision-guided pick and place automation",
         "imageCaption": "VISION-GUIDED ROBOTIC AUTOMATION",
         "details": [
