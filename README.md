@@ -1,6 +1,8 @@
-# Product showcase template
+# ROM Dynamics product website
 
-A reusable, responsive static product website inspired by the visual direction of [CATCHY Robotics](https://catchy.ethz.ch/): a dark hero, large centered wordmark, red accent, cream sections, and restrained motion. All product and company copy is sample content. The robot is an original concept illustration, not a real product photograph.
+**မြန်မာလို member / advisor ဖြည့်နည်းနဲ့ product အသစ်ထပ်ထည့်နည်း:** [README-MM.md](README-MM.md)
+
+A reusable, responsive static product website inspired by the visual direction of [CATCHY Robotics](https://catchy.ethz.ch/): a dark hero, large centered wordmark, red accent, cream sections, and restrained motion. Company copy and contact details are configured for ROM Dynamics using its public website. Team profiles remain placeholders for the owner to replace with real staff details. The robot is an original concept illustration, not a real product photograph.
 
 No framework, package installation, build step, database, or API key is needed. Fonts and illustrations are hosted locally.
 
@@ -54,13 +56,13 @@ The accent color updates the interface; the sample SVG illustrations have their 
 
 Edit `team.members` for engineers and `team.advisors.members` for teachers and mentors. Profiles support `name`, `role`, `focus`, `image`, `imageAlt`, and optional `profileUrl`. Advisors also support `title` and `affiliation`. Add or remove objects to change the number of people. Leave `profileUrl` empty when no link is available.
 
-Place replacement photos in `public/assets/people/` and update their paths. The shipped names and roles are fictional sample profiles; the stock photos do not identify ROM Dynamics employees or advisors. After replacing the samples, set `team.sampleNote` to an empty string. Portraits work offline and appear in black and white, revealing color on hover or keyboard focus. Desktop uses three columns, tablets two, and small phones one.
+Place replacement photos in `public/assets/people/` and update their paths. The shipped names and roles are fictional sample profiles; the stock photos do not identify ROM Dynamics employees or advisors. After replacing the samples, set `team.sampleNote` to an empty string. Portraits work offline and appear in black and white, revealing color on hover or keyboard focus. Desktop uses three columns and phones two; members follow the list order from left to right in each row.
 
 Set `team` to `null` and remove the Team navigation item to omit the whole section. An empty advisor members list omits the advisor subsection. Direct section links are `#team` and `#advisors`.
 
 ### Links and contacts
 
-Replace `example.com` links and `hello@example.com` before publishing a real business website. The contact CTA opens the visitor’s email application; no form messages are collected. Leave `contact.phone` or `contact.email` empty to hide them. Navigation anchors use the fixed section IDs: `#home`, `#vision`, `#products`, `#technology`, `#team`, `#advisors`, `#about`, `#contact`.
+Review company contacts, product details, and team profiles before publishing. The contact CTA opens the visitor’s email application; no form messages are collected. Leave `contact.phone` or `contact.email` empty to hide them. Navigation anchors use the fixed section IDs: `#home`, `#vision`, `#products`, `#technology`, `#team`, `#advisors`, `#about`, `#contact`.
 
 Edit `footer.socials` to change social profile links. Each item has a `label` and `href`; add or remove items as needed. The included LinkedIn, GitHub, and Facebook URLs are ROM Dynamics profiles supplied for this site. Links open in a new tab. Set `socials` to `[]` to hide the social navigation.
 
@@ -73,7 +75,7 @@ Copy the project, replace `site.js` and the assets, and connect the new reposito
 Choose this repository in **Workers & Pages → Create application → Pages → Import an existing Git repository**:
 
 - Framework preset: **None**
-- Build command: **leave empty**
+- Build command: **exit 0**
 - Build output directory: **public**
 - Root directory: **repository root**
 - Environment variables: **none**
