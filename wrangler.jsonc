@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler-schema.json",
+  "name": "rom-product-showcase",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./public"
+  }
+}
