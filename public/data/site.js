@@ -278,10 +278,26 @@ window.SITE_DATA = {
     "sampleNote": "",
     "members": [
       {
+        "name": "Kaung Htet Tun",
+        "role": "ACTO · Robotics Software Team Lead",
+        "focus": "Mechatronics engineering and robotics software development. 2 years of experience at Hitachi Elevator Myanmar and 4 years of robotics development experience at ROM Robotics.",
+        "image": "assets/people/kaung-htet-tun.jpg",
+        "imageAlt": "Portrait of Kaung Htet Tun, Assistant Chief Technology Officer",
+        "profileUrl": ""
+      },
+      {
+        "name": "Kyaw Swar Tun",
+        "role": "System & Software Engineer",
+        "focus": "Computer Science graduate with experience as an ERP Consultant at ACE ERP Software and over 2 years as a System Engineer at Yangon International Airport. Leads system and software development at ROM Robotics and Deep Blue AI Lab.",
+        "image": "assets/people/kyaw-swar-tun.jpeg",
+        "imageAlt": "Portrait of Kyaw Swar Tun, System and Software Engineer",
+        "profileUrl": ""
+      },
+      {
         "name": "Aung Khant Moe",
         "role": "Circuit Design & Robotics Engineer",
         "focus": "Electronic circuit design, robotics hardware & system development",
-        "image": "assets/people/aung-khant-moe.jpg",
+        "image": "assets/people/aung-khant-moe.jpeg",
         "imageAlt": "Portrait of Aung Khant Moe, Circuit Design and Robotics Engineer at ROM Dynamics",
         "profileUrl": ""
       },
@@ -289,7 +305,7 @@ window.SITE_DATA = {
         "name": "Htet Wai Yan",
         "role": "Robotics Engineer",
         "focus": "Robotic systems development & engineering",
-        "image": "assets/people/htet-wai-yan.jpg",
+        "image": "assets/people/htet-wai-yan.jpeg",
         "imageAlt": "Portrait of Htet Wai Yan, Robotics Engineer at ROM Dynamics",
         "profileUrl": ""
       },
@@ -297,7 +313,7 @@ window.SITE_DATA = {
         "name": "Hmue Set San",
         "role": "Robotics & AI Engineer",
         "focus": "Robotics engineering, artificial intelligence & intelligent systems",
-        "image": "assets/people/hmue-set-san.jpg",
+        "image": "assets/people/hmue-set-san.jpeg",
         "imageAlt": "Portrait of Hmue Set San, Robotics and AI Engineer at ROM Dynamics",
         "profileUrl": ""
       },
@@ -305,7 +321,7 @@ window.SITE_DATA = {
         "name": "Phyu Pyar Chan Myae Kyaw",
         "role": "Robotics & AI Developer",
         "focus": "Robotics software development & AI integration",
-        "image": "assets/people/phyu-pyar-chan-myae-kyaw.jpg",
+        "image": "assets/people/phyu-pyar-chan-myae-kyaw.jpeg",
         "imageAlt": "Portrait of Phyu Pyar Chan Myae Kyaw, Robotics and AI Developer at ROM Dynamics",
         "profileUrl": ""
       },
@@ -313,7 +329,7 @@ window.SITE_DATA = {
         "name": "Yu Yu Aung",
         "role": "AI & Software Engineer",
         "focus": "Artificial intelligence, software engineering & intelligent applications",
-        "image": "assets/people/yu-yu-aung.jpg",
+        "image": "assets/people/yu-yu-aung.jpeg",
         "imageAlt": "Portrait of Yu Yu Aung, AI and Software Engineer at ROM Dynamics",
         "profileUrl": ""
       }
@@ -326,32 +342,12 @@ window.SITE_DATA = {
       "members": [
         {
           "title": "CHIEF EXECUTIVE OFFICER",
-          "name": "Pyae Sone Aung",
+          "name": "Pyae Soan Aung",
           "role": "CEO · Robotics & Technology Specialist",
           "affiliation": "ROM Robotics",
           "focus": "10 years of experience in autonomous mobile robot and robotic manipulator simulation and hardware design. Former CTO with 3 years of technology leadership experience, alongside 20+ years of freelance experience in software technologies including Pascal, COBOL, and web development.",
-          "image": "assets/people/pyae-sone-aung.jpg",
+          "image": "assets/people/pyae-sone-aung.jpeg",
           "imageAlt": "Portrait of Pyae Sone Aung, CEO of ROM Robotics",
-          "profileUrl": ""
-        },
-        {
-          "title": "ASSISTANT CHIEF TECHNOLOGY OFFICER",
-          "name": "Kaung Htet Tun",
-          "role": "ACTO · Robotics Software Team Lead",
-          "affiliation": "ROM Robotics",
-          "focus": "Mechatronics engineer and robotics software developer with 2 years of experience at Hitachi Elevator Myanmar and 4 years of robotics development experience at ROM Robotics.",
-          "image": "assets/people/kaung-htet-tun.jpg",
-          "imageAlt": "Portrait of Kaung Htet Tun, Assistant Chief Technology Officer at ROM Robotics",
-          "profileUrl": ""
-        },
-        {
-          "title": "SYSTEM ENGINEERING",
-          "name": "Kyaw Swar Tun",
-          "role": "System & Software Engineer",
-          "affiliation": "ROM Robotics · Deep Blue AI Lab",
-          "focus": "Computer Science graduate with experience as an ERP Consultant at ACE ERP Software and over 2 years as a System Engineer at Yangon International Airport. Currently leading system and software development work at ROM Robotics and Deep Blue AI Lab.",
-          "image": "assets/people/kyaw-swar-tun.jpg",
-          "imageAlt": "Portrait of Kyaw Swar Tun, System and Software Engineer",
           "profileUrl": ""
         },
         {
@@ -360,7 +356,7 @@ window.SITE_DATA = {
           "role": "Senior Engineer · Relationship Manager",
           "affiliation": "ROM Robotics",
           "focus": "M.Tech in Aerospace Engineering from Moscow Aviation Technology Institute (MATI), specializing in aircraft design. Brings 5 years of experience in administrative and organizational work at ROM Robotics.",
-          "image": "assets/people/khine-lwin.jpg",
+          "image": "assets/people/khine-lwin.jpeg",
           "imageAlt": "Portrait of Khine Lwin, Senior Engineer and Relationship Manager at ROM Robotics",
           "profileUrl": ""
         }

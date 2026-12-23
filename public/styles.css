@@ -748,19 +748,26 @@ h3 {
 
 .application-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 
   margin-top: 65px;
   border-top: 1px solid var(--line);
 }
 
 .application-grid article {
-  padding: 25px 30px 0 0;
+  padding: 25px 30px 25px 0;
+  min-width: 0;
 }
 
-.application-grid article + article {
+/* Vertical borders between columns */
+.application-grid article:not(:nth-child(3n + 1)) {
   padding-left: 30px;
   border-left: 1px solid var(--line);
+}
+
+/* Horizontal border for the second row */
+.application-grid article:nth-child(n + 4) {
+  border-top: 1px solid var(--line);
 }
 
 .application-grid .mono {
@@ -777,6 +784,48 @@ h3 {
   font-size: 14px;
   margin-top: 15px;
   max-width: 300px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .application-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .application-grid article:not(:nth-child(3n + 1)) {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .application-grid article:nth-child(n + 4) {
+    border-top: none;
+  }
+
+  .application-grid article:nth-child(even) {
+    padding-left: 25px;
+    border-left: 1px solid var(--line);
+  }
+
+  .application-grid article:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .application-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .application-grid article,
+  .application-grid article:nth-child(even) {
+    padding: 25px 0;
+    border-left: none;
+  }
+
+  .application-grid article:nth-child(n + 2) {
+    border-top: 1px solid var(--line);
+  }
 }
 
 
