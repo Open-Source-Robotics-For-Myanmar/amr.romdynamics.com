@@ -268,102 +268,106 @@ window.SITE_DATA = {
       }
     ]
   },
+
   "team": {
     "label": "THE PEOPLE",
     "heading": "The people",
     "headingMuted": "behind ROM Dynamics.",
-    "introHeading": "From an idea to something real.",
-    "description": "Our work brings together mechanical, electrical, software, and systems engineering.",
-    "sampleNote": "Sample profiles and stock portraits. Replace these with your own team.",
+    "introHeading": "Engineering ideas into reality.",
+    "description": "Our team brings together expertise in robotics, artificial intelligence, mechanical and electrical engineering, and software development to build intelligent robotic systems.",
+    "sampleNote": "",
     "members": [
       {
-        "name": "Sample Engineer 01",
-        "role": "Mechanical Engineer",
-        "focus": "Product design & prototyping",
-        "image": "assets/people/engineer-01.jpg",
-        "imageAlt": "Sample stock portrait for an engineering profile",
+        "name": "Aung Khant Moe",
+        "role": "Circuit Design & Robotics Engineer",
+        "focus": "Electronic circuit design, robotics hardware & system development",
+        "image": "assets/people/aung-khant-moe.jpg",
+        "imageAlt": "Portrait of Aung Khant Moe, Circuit Design and Robotics Engineer at ROM Dynamics",
         "profileUrl": ""
       },
       {
-        "name": "Sample Engineer 02",
-        "role": "Electrical Engineer",
-        "focus": "Electronics & embedded systems",
-        "image": "assets/people/engineer-02.jpg",
-        "imageAlt": "Sample stock portrait for an engineering profile",
+        "name": "Htet Wai Yan",
+        "role": "Robotics Engineer",
+        "focus": "Robotic systems development & engineering",
+        "image": "assets/people/htet-wai-yan.jpg",
+        "imageAlt": "Portrait of Htet Wai Yan, Robotics Engineer at ROM Dynamics",
         "profileUrl": ""
       },
       {
-        "name": "Sample Engineer 03",
-        "role": "Software Engineer",
-        "focus": "Software & intelligent systems",
-        "image": "assets/people/engineer-03.jpg",
-        "imageAlt": "Sample stock portrait for an engineering profile",
+        "name": "Hmue Set San",
+        "role": "Robotics & AI Engineer",
+        "focus": "Robotics engineering, artificial intelligence & intelligent systems",
+        "image": "assets/people/hmue-set-san.jpg",
+        "imageAlt": "Portrait of Hmue Set San, Robotics and AI Engineer at ROM Dynamics",
         "profileUrl": ""
       },
       {
-        "name": "Sample Engineer 04",
-        "role": "Systems Engineer",
-        "focus": "Integration & testing",
-        "image": "assets/people/engineer-04.jpg",
-        "imageAlt": "Sample stock portrait for an engineering profile",
+        "name": "Phyu Pyar Chan Myae Kyaw",
+        "role": "Robotics & AI Developer",
+        "focus": "Robotics software development & AI integration",
+        "image": "assets/people/phyu-pyar-chan-myae-kyaw.jpg",
+        "imageAlt": "Portrait of Phyu Pyar Chan Myae Kyaw, Robotics and AI Developer at ROM Dynamics",
         "profileUrl": ""
       },
       {
-        "name": "Sample Engineer 05",
-        "role": "Product Designer",
-        "focus": "Research & user experience",
-        "image": "assets/people/engineer-05.jpg",
-        "imageAlt": "Sample stock portrait for a design profile",
-        "profileUrl": ""
-      },
-      {
-        "name": "Sample Engineer 06",
-        "role": "Controls Engineer",
-        "focus": "Motion planning & control",
-        "image": "assets/people/engineer-06.jpg",
-        "imageAlt": "Sample stock portrait for an engineering profile",
+        "name": "Yu Yu Aung",
+        "role": "AI & Software Engineer",
+        "focus": "Artificial intelligence, software engineering & intelligent applications",
+        "image": "assets/people/yu-yu-aung.jpg",
+        "imageAlt": "Portrait of Yu Yu Aung, AI and Software Engineer at ROM Dynamics",
         "profileUrl": ""
       }
     ],
     "advisors": {
-      "label": "TEACHERS & ADVISORS",
+      "label": "LEADERSHIP & TECHNICAL EXPERTISE",
       "heading": "Guided by",
       "headingMuted": "experience.",
-      "description": "Engineering grows through shared knowledge. Meet the teachers, mentors, and advisors supporting the team.",
+      "description": "ROM Dynamics is supported by experienced leaders and engineering professionals with backgrounds in robotics, software, systems engineering, and aerospace technology.",
       "members": [
         {
-          "title": "SAMPLE PROFESSOR",
-          "name": "Sample Advisor 01",
-          "role": "Engineering Advisor",
-          "affiliation": "Your institution or company",
-          "focus": "Product engineering & research",
-          "image": "assets/people/advisor-01.jpg",
-          "imageAlt": "Sample stock portrait for an advisor profile",
+          "title": "CHIEF EXECUTIVE OFFICER",
+          "name": "Pyae Sone Aung",
+          "role": "CEO · Robotics & Technology Specialist",
+          "affiliation": "ROM Robotics",
+          "focus": "10 years of experience in autonomous mobile robot and robotic manipulator simulation and hardware design. Former CTO with 3 years of technology leadership experience, alongside 20+ years of freelance experience in software technologies including Pascal, COBOL, and web development.",
+          "image": "assets/people/pyae-sone-aung.jpg",
+          "imageAlt": "Portrait of Pyae Sone Aung, CEO of ROM Robotics",
           "profileUrl": ""
         },
         {
-          "title": "SAMPLE TEACHER",
-          "name": "Sample Advisor 02",
-          "role": "Technical Mentor",
-          "affiliation": "Your institution or company",
-          "focus": "Systems design & education",
-          "image": "assets/people/advisor-02.jpg",
-          "imageAlt": "Sample stock portrait for a teacher profile",
+          "title": "ASSISTANT CHIEF TECHNOLOGY OFFICER",
+          "name": "Kaung Htet Tun",
+          "role": "ACTO · Robotics Software Team Lead",
+          "affiliation": "ROM Robotics",
+          "focus": "Mechatronics engineer and robotics software developer with 2 years of experience at Hitachi Elevator Myanmar and 4 years of robotics development experience at ROM Robotics.",
+          "image": "assets/people/kaung-htet-tun.jpg",
+          "imageAlt": "Portrait of Kaung Htet Tun, Assistant Chief Technology Officer at ROM Robotics",
           "profileUrl": ""
         },
         {
-          "title": "SAMPLE RESEARCHER",
-          "name": "Sample Advisor 03",
-          "role": "Research Advisor",
-          "affiliation": "Your institution or company",
-          "focus": "Applied research & innovation",
-          "image": "assets/people/advisor-03.jpg",
-          "imageAlt": "Sample stock portrait for a research advisor profile",
+          "title": "SYSTEM ENGINEERING",
+          "name": "Kyaw Swar Tun",
+          "role": "System & Software Engineer",
+          "affiliation": "ROM Robotics · Deep Blue AI Lab",
+          "focus": "Computer Science graduate with experience as an ERP Consultant at ACE ERP Software and over 2 years as a System Engineer at Yangon International Airport. Currently leading system and software development work at ROM Robotics and Deep Blue AI Lab.",
+          "image": "assets/people/kyaw-swar-tun.jpg",
+          "imageAlt": "Portrait of Kyaw Swar Tun, System and Software Engineer",
+          "profileUrl": ""
+        },
+        {
+          "title": "SENIOR ENGINEER",
+          "name": "Khine Lwin",
+          "role": "Senior Engineer · Relationship Manager",
+          "affiliation": "ROM Robotics",
+          "focus": "M.Tech in Aerospace Engineering from Moscow Aviation Technology Institute (MATI), specializing in aircraft design. Brings 5 years of experience in administrative and organizational work at ROM Robotics.",
+          "image": "assets/people/khine-lwin.jpg",
+          "imageAlt": "Portrait of Khine Lwin, Senior Engineer and Relationship Manager at ROM Robotics",
           "profileUrl": ""
         }
       ]
     }
   },
+
   "about": {
     "label": "OUR STORY",
     "heading": "Built with curiosity.",
