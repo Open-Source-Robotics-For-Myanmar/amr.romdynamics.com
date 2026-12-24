@@ -285,7 +285,7 @@ window.SITE_DATA = {
         "name": "Kaung Htet Tun",
         "role": "ACTO · Robotics Software Team Lead",
         "focus": "Mechatronics engineering and robotics software development. 2 years of experience at Hitachi Elevator Myanmar and 4 years of robotics development experience at ROM Robotics.",
-        "image": "assets/people/kaung-htet-tun.jpg",
+        "image": "assets/people/kaung-htet-tun.jpeg",
         "imageAlt": "Portrait of Kaung Htet Tun, Assistant Chief Technology Officer",
         "profileUrl": ""
       },
