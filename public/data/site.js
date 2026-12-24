@@ -457,7 +457,7 @@ window.SITE_DATA = {
       },
       {
         "name": "Thanlyin Technological University",
-        "logo": "ttu.png"
+        "logo": "partners/ttu.png"
       },
       {
         "name": "Yadanabon Cyber City",
