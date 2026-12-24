@@ -35,6 +35,10 @@ window.SITE_DATA = {
       "href": "#about"
     },
     {
+      "label": "Partners",
+      "href": "#partners"
+    },
+    {
       "label": "Contact",
       "href": "#contact"
     }
@@ -407,5 +411,63 @@ window.SITE_DATA = {
         "href": "https://www.facebook.com/ROMROBOTS/"
       }
     ]
-  }
+  },
+
+  
+  "partners": {
+    "label": "OUR PARTNERS",
+    "heading": "Connected by",
+    "headingMuted": "collaboration.",
+    "items": [
+      {
+        "name": "Ace of Data",
+        "logo": "public/partners/ace_of_data.png"
+      },
+      {
+        "name": "Amazon Web Services",
+        "logo": "public/partners/aws.webp"
+      },
+      {
+        "name": "British United College",
+        "logo": "public/partners/buc.png"
+      },
+      {
+        "name": "DeepBlue AI Labs",
+        "logo": "public/partners/deepblue.png"
+      },
+      {
+        "name": "GitHub",
+        "logo": "public/partners/github.png"
+      },
+      {
+        "name": "Karmine Labs",
+        "logo": "public/partners/karmine.webp"
+      },
+      {
+        "name": "MG Myanmar Gaskets",
+        "logo": "public/partners/mg_myanmar.jpeg"
+      },
+      {
+        "name": "Myanmar Institute of Technology",
+        "logo": "public/partners/mit.jpeg"
+      },
+      {
+        "name": "Mandalay Technological University",
+        "logo": "public/partners/mtu.jpeg"
+      },
+      {
+        "name": "Thanlyin Technological University",
+        "logo": "public/partners/ttu.png"
+      },
+      {
+        "name": "Yadanabon Cyber City",
+        "logo": "public/partners/ycc.png"
+      },
+      {
+        "name": "Yangon Technological University",
+        "logo": "public/partners/ytu.png"
+      }
+    ]
+  },
+
 };

@@ -2347,3 +2347,249 @@ p {
     margin-top: 20px;
   }
 }
+
+
+/* ========================================
+   PARTNERS SECTION
+======================================== */
+
+.partners {
+  background: #f7f3ed;
+  padding-top: 85px;
+  padding-bottom: 110px;
+}
+
+.partners-introduction {
+  max-width: 750px;
+}
+
+.partners-introduction h2 {
+  font-size: clamp(38px, 4.7vw, 70px);
+}
+
+.partners-introduction .muted {
+  color: #96918a;
+}
+
+
+/* Partners Grid */
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 16px;
+  margin-top: 55px;
+}
+
+
+/* Individual Partner Card */
+
+.partner-card {
+  min-width: 0;
+  min-height: 112px;
+
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  position: relative;
+  overflow: hidden;
+
+  padding: 20px 24px;
+
+  background: #fff;
+  border: 1px solid #11111112;
+  border-radius: 5px;
+
+  box-shadow: 0 3px 12px #11111105;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+/* Subtle accent line */
+
+.partner-card::before {
+  content: '';
+
+  position: absolute;
+  left: 0;
+  top: 20%;
+  bottom: 20%;
+
+  width: 2px;
+
+  background: var(--accent);
+
+  transform: scaleY(0);
+  transform-origin: center;
+
+  transition: transform 0.3s ease;
+}
+
+
+/* Logo Container */
+
+.partner-logo {
+  flex: 0 0 58px;
+
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  border-radius: 4px;
+
+  background: #fff;
+}
+
+
+/* Actual Logo */
+
+.partner-logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  padding: 5px;
+
+  transition: transform 0.4s ease;
+}
+
+
+/* Partner Name */
+
+.partner-card h3 {
+  flex: 1;
+  min-width: 0;
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.3px;
+
+  color: #242321;
+}
+
+
+/* Small Arrow */
+
+.partner-arrow {
+  flex-shrink: 0;
+
+  font-size: 17px;
+  color: #b5afa7;
+
+  opacity: 0;
+  transform: translate(-5px, 5px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+
+/* Hover Interaction */
+
+.partner-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #b9272245;
+
+  box-shadow: 0 12px 28px #1111110d;
+}
+
+.partner-card:hover::before {
+  transform: scaleY(1);
+}
+
+.partner-card:hover .partner-logo img {
+  transform: scale(1.08);
+}
+
+.partner-card:hover .partner-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+  color: var(--accent);
+}
+
+
+/* ========================================
+   PARTNERS RESPONSIVE
+======================================== */
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .partners-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .partner-card {
+    padding: 18px 20px;
+  }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .partners {
+    padding-top: 65px;
+    padding-bottom: 80px;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 38px;
+  }
+
+  .partner-card {
+    min-height: 96px;
+    padding: 16px 18px;
+    gap: 18px;
+  }
+
+  .partner-logo {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .partner-card h3 {
+    font-size: 14px;
+  }
+
+  .partner-arrow {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-card,
+  .partner-card::before,
+  .partner-logo img,
+  .partner-arrow {
+    transition: none;
+  }
+
+  .partner-card:hover {
+    transform: none;
+  }
+}
+

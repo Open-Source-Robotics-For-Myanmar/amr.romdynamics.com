@@ -273,6 +273,65 @@ function teamSection(team) {
 }
 
 
+
+// -----------------------------------------------------------------------------
+// Partners Component
+// -----------------------------------------------------------------------------
+
+function partnerSection(partners) {
+  if (!partners || !partners.items?.length) return '';
+
+  return `
+    <section
+      class="section light partners"
+      id="partners"
+      aria-label="${text(partners.label)}"
+    >
+
+      ${sectionLabel('06', partners.label)}
+
+      <div class="partners-introduction reveal">
+        ${heading(partners)}
+      </div>
+
+      <div class="partners-grid reveal">
+
+        ${(partners.items || [])
+          .map((partner, index) => `
+            <article
+              class="partner-card"
+              style="--partner-index: ${index}"
+            >
+
+              <div class="partner-logo">
+
+              <img
+                src="${partner.logo}"
+                alt="${text(partner.name)} logo"
+                class="partner-logo-image"
+                loading="lazy"
+                onerror="console.error('Failed to load partner logo:', this.src)"
+              >
+              </div>
+
+              <h3>
+                ${text(partner.name)}
+              </h3>
+
+              <span class="partner-arrow" aria-hidden="true">
+                ↗
+              </span>
+
+            </article>
+          `)
+          .join('')}
+
+      </div>
+
+    </section>
+  `;
+}
+
 // -----------------------------------------------------------------------------
 // Main Site Rendering
 // -----------------------------------------------------------------------------
@@ -779,6 +838,10 @@ function render(site) {
 
       </section>
 
+      <!-- Partners Section -->
+
+      ${partnerSection(site.partners)}
+
 
       <!-- Contact Section -->
 
@@ -788,7 +851,7 @@ function render(site) {
         aria-label="${text(contact.label)}"
       >
 
-        ${sectionLabel(site.team ? '06' : '05', contact.label)}
+        ${sectionLabel('07', contact.label)}
 
         <div class="two-column reveal">
 
