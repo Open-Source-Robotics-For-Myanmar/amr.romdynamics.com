@@ -421,51 +421,51 @@ window.SITE_DATA = {
     "items": [
       {
         "name": "Ace of Data",
-        "logo": "public/partners/ace_of_data.png"
+        "logo": "partners/ace_of_data.png"
       },
       {
         "name": "Amazon Web Services",
-        "logo": "public/partners/aws.webp"
+        "logo": "partners/aws.webp"
       },
       {
         "name": "British United College",
-        "logo": "public/partners/buc.png"
+        "logo": "partners/buc.png"
       },
       {
         "name": "DeepBlue AI Labs",
-        "logo": "public/partners/deepblue.png"
+        "logo": "partners/deepblue.png"
       },
       {
         "name": "GitHub",
-        "logo": "public/partners/github.png"
+        "logo": "partners/github.png"
       },
       {
         "name": "Karmine Labs",
-        "logo": "public/partners/karmine.webp"
+        "logo": "partners/karmine.webp"
       },
       {
         "name": "MG Myanmar Gaskets",
-        "logo": "public/partners/mg_myanmar.jpeg"
+        "logo": "partners/mg_myanmar.jpeg"
       },
       {
         "name": "Myanmar Institute of Technology",
-        "logo": "public/partners/mit.jpeg"
+        "logo": "partners/mit.jpeg"
       },
       {
         "name": "Mandalay Technological University",
-        "logo": "public/partners/mtu.jpeg"
+        "logo": "partners/mtu.jpeg"
       },
       {
         "name": "Thanlyin Technological University",
-        "logo": "public/partners/ttu.png"
+        "logo": "ttu.png"
       },
       {
         "name": "Yadanabon Cyber City",
-        "logo": "public/partners/ycc.png"
+        "logo": "partners/ycc.png"
       },
       {
         "name": "Yangon Technological University",
-        "logo": "public/partners/ytu.png"
+        "logo": "partners/ytu.png"
       }
     ]
   },
